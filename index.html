@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a46">
+  <meta name="description" content="Thông tin lớp học Thiết kế hệ thống AI Level 1 do giáo viên Nguyễn Đình Vương phụ trách.">
+  <title>Thiết kế hệ thống AI Level 1 | Nguyễn Đình Vương</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Điều hướng chính">
+      <a class="brand" href="#top" aria-label="Trang đầu">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>
+          <strong>AI SYSTEM DESIGN</strong>
+          <small>LEVEL 1</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Mở menu</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#teacher">Giáo viên</a>
+        <a href="#goals">Mục tiêu</a>
+        <a href="#curriculum">Nội dung</a>
+        <a href="#assessment">Đánh giá</a>
+        <a href="#agreements">Quy ước</a>
+        <a href="#expectations">Đồng hành</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Thông tin lớp học</p>
+          <h1 id="hero-title">Thiết kế hệ thống <span>AI Level 1</span></h1>
+          <p class="hero-lead">Học qua thực hành, khám phá dữ liệu và cùng nhau phát triển những dự án AI an toàn, hữu ích và có trách nhiệm.</p>
+          <div class="hero-tags" aria-label="Định hướng lớp học">
+            <span tabindex="0" data-tooltip="Học bằng cách tự tay xây dựng, chạy thử và điều chỉnh sản phẩm.">&lt;/&gt; Học thực hành</span>
+            <span tabindex="0" data-tooltip="Quan sát dữ liệu, đặt câu hỏi và tìm bằng chứng trước khi kết luận.">◉ Khám phá dữ liệu</span>
+            <span tabindex="0" data-tooltip="Biến một vấn đề thực tế thành dự án AI có thể trình bày và cải tiến.">↗ Phát triển dự án</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#curriculum">Khám phá chương trình</a>
+            <a class="button ghost" href="mailto:ict.vuongnd@lsts.edu.vn">Liên hệ giáo viên</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Mô hình tương tác về các thành phần của hệ thống AI">
+          <div class="system-orbit interactive-card">
+            <div class="orbit-ring ring-one" aria-hidden="true"></div>
+            <div class="orbit-ring ring-two" aria-hidden="true"></div>
+            <div class="ai-core" aria-live="polite">
+              <span>AI</span>
+              <strong id="system-focus-title">Hệ thống</strong>
+              <small id="system-focus-text">Kết nối dữ liệu, mô hình, đánh giá và trách nhiệm.</small>
+            </div>
+            <button class="orbit-node node-data active" type="button" data-system-title="Dữ liệu" data-system-text="Dữ liệu phù hợp, được bảo vệ và có chất lượng là nền tảng của hệ thống AI." data-tooltip="Chọn để xem vai trò của dữ liệu.">
+              <span aria-hidden="true">▦</span><strong>Dữ liệu</strong>
+            </button>
+            <button class="orbit-node node-model" type="button" data-system-title="Mô hình" data-system-text="Mô hình học từ dữ liệu để nhận biết mẫu, dự đoán hoặc hỗ trợ quyết định." data-tooltip="Chọn để xem vai trò của mô hình.">
+              <span aria-hidden="true">⌘</span><strong>Mô hình</strong>
+            </button>
+            <button class="orbit-node node-evaluate" type="button" data-system-title="Đánh giá" data-system-text="Kết quả cần được kiểm thử, giải thích và so sánh bằng tiêu chí rõ ràng." data-tooltip="Chọn để xem vai trò của đánh giá.">
+              <span aria-hidden="true">◎</span><strong>Đánh giá</strong>
+            </button>
+            <button class="orbit-node node-ethics" type="button" data-system-title="Trách nhiệm" data-system-text="Quyền riêng tư, công bằng và tác động đến con người luôn được cân nhắc trong thiết kế." data-tooltip="Chọn để xem vai trò của AI có trách nhiệm.">
+              <span aria-hidden="true">◇</span><strong>Trách nhiệm</strong>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="section container" id="teacher" aria-labelledby="teacher-title">
+      <article class="info-card interactive-card teacher-card reveal">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <div>
+            <p class="kicker">Giới thiệu</p>
+            <h2 id="teacher-title">Giáo viên phụ trách</h2>
+          </div>
+        </div>
+
+        <div class="teacher-layout">
+          <div class="teacher-copy">
+            <div class="teacher-profile">
+              <div class="avatar-ring" tabindex="0" data-tooltip="Ảnh đại diện của giáo viên Nguyễn Đình Vương.">
+                <img src="assets/teacher-main.jpg" alt="Ảnh đại diện giáo viên Nguyễn Đình Vương" width="1056" height="1440">
+              </div>
+              <div>
+                <h3>Nguyễn Đình Vương</h3>
+                <p class="role">ICT Teacher</p>
+                <a class="email-link" href="mailto:ict.vuongnd@lsts.edu.vn" data-tooltip="Nhấn để mở ứng dụng email.">ict.vuongnd@lsts.edu.vn</a>
+              </div>
+            </div>
+
+            <p class="teacher-intro">Lớp học được tổ chức theo hướng thực hành, khám phá dữ liệu và phát triển dự án. Học sinh được khuyến khích thử nghiệm, quan sát kết quả, trao đổi thiện chí và ứng dụng AI để giải quyết những vấn đề gần gũi trong cuộc sống.</p>
+
+            <div class="teacher-values" aria-label="Giá trị của lớp học">
+              <span tabindex="0" data-tooltip="Mỗi câu hỏi đều có giá trị khi giúp chúng ta hiểu vấn đề rõ hơn.">Tò mò</span>
+              <span tabindex="0" data-tooltip="Sai sót là dữ liệu để điều chỉnh, không phải lý do để ngại thử.">Dám thử</span>
+              <span tabindex="0" data-tooltip="Lắng nghe và góp ý để cùng cải thiện sản phẩm.">Cùng tiến bộ</span>
+            </div>
+          </div>
+
+          <figure class="teacher-feature" tabindex="0" data-tooltip="Di chuột lên ảnh để phóng to nhẹ.">
+            <div class="image-frame">
+              <img src="assets/teacher-event-wide.jpg" alt="Giáo viên Nguyễn Đình Vương tại khu vực trưng bày VEX Robotics" width="1280" height="720">
+            </div>
+            <figcaption>
+              <strong>Kết nối học tập với trải nghiệm thực tế</strong>
+              <span>Khuyến khích học sinh quan sát, đặt câu hỏi và chia sẻ điều mình khám phá.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section class="section container split-grid" aria-label="Mục tiêu và nội dung học tập">
+      <article class="info-card interactive-card reveal" id="goals">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <div>
+            <p class="kicker">Định hướng</p>
+            <h2>Mục tiêu của lớp học</h2>
+          </div>
+        </div>
+        <ul class="feature-list target-list">
+          <li tabindex="0" data-tooltip="Nhìn AI như một hệ thống gồm dữ liệu, mô hình, con người và bối cảnh sử dụng."><span class="feature-icon" aria-hidden="true">◎</span><div><strong>Hiểu hệ thống AI</strong><p>Hiểu nguyên lý và các thành phần cơ bản của một hệ thống AI.</p></div></li>
+          <li tabindex="0" data-tooltip="Từ dữ liệu đến một mô hình có thể chạy, kiểm thử và giải thích."><span class="feature-icon" aria-hidden="true">&lt;/&gt;</span><div><strong>Xây dựng mô hình</strong><p>Sử dụng Python, dữ liệu và học máy để xây dựng mô hình đơn giản.</p></div></li>
+          <li tabindex="0" data-tooltip="Cân nhắc an toàn, công bằng, quyền riêng tư và tác động đến người dùng."><span class="feature-icon" aria-hidden="true">◇</span><div><strong>AI có trách nhiệm</strong><p>Thiết kế và sử dụng AI an toàn, công bằng, có trách nhiệm.</p></div></li>
+        </ul>
+      </article>
+
+      <article class="info-card interactive-card reveal" id="curriculum">
+        <div class="section-heading purple">
+          <span class="section-number">03</span>
+          <div>
+            <p class="kicker">Chương trình</p>
+            <h2>Nội dung học tập</h2>
+          </div>
+        </div>
+        <div class="topic-grid">
+          <span tabindex="0" data-tooltip="Bảo vệ danh tính số, tài khoản và dữ liệu cá nhân.">Công dân số &amp; an toàn dữ liệu</span>
+          <span tabindex="0" data-tooltip="Làm quen với cách máy học từ ví dụ và dữ liệu.">Nhập môn AI &amp; học máy</span>
+          <span tabindex="0" data-tooltip="Nhận biết dữ liệu thiếu cân bằng và tác động đến kết quả.">Thiên vị dữ liệu &amp; đạo đức AI</span>
+          <span tabindex="0" data-tooltip="Huấn luyện nhanh mô hình nhận dạng hình ảnh, âm thanh hoặc tư thế.">Teachable Machine</span>
+          <span tabindex="0" data-tooltip="Hiểu LLM và viết yêu cầu rõ ràng, có ngữ cảnh, có tiêu chí.">LLM &amp; kỹ năng viết prompt</span>
+          <span tabindex="0" data-tooltip="Thực hành mã Python trên môi trường trực tuyến.">Google Colab, Python &amp; Pandas</span>
+          <span tabindex="0" data-tooltip="Tìm xu hướng và kể câu chuyện bằng dữ liệu.">Phân tích &amp; trực quan hóa dữ liệu</span>
+          <span tabindex="0" data-tooltip="Nhóm các điểm dữ liệu có đặc điểm tương đồng.">Gom cụm dữ liệu</span>
+          <span tabindex="0" data-tooltip="Dự đoán nhãn hoặc giá trị từ dữ liệu đầu vào.">Phân loại &amp; hồi quy</span>
+          <span tabindex="0" data-tooltip="Mô hình ra quyết định bằng các câu hỏi phân nhánh.">Cây quyết định</span>
+          <span tabindex="0" data-tooltip="Nhận biết khi mô hình học quá sát dữ liệu huấn luyện.">Đánh giá mô hình &amp; overfitting</span>
+          <span tabindex="0" data-tooltip="Vận dụng kiến thức để tạo sản phẩm giải quyết vấn đề thực tế.">Dự án xây dựng hệ thống AI</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section assessment-section" id="assessment" aria-labelledby="assessment-title">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <span class="section-number">04</span>
+          <div>
+            <p class="kicker">Lộ trình</p>
+            <h2 id="assessment-title">Kế hoạch đánh giá</h2>
+          </div>
+        </div>
+
+        <div class="semester-tabs reveal" role="tablist" aria-label="Chọn học kỳ">
+          <button class="semester-tab active" type="button" role="tab" aria-selected="true" aria-controls="semester-1" id="tab-1" data-target="semester-1">Học kỳ I</button>
+          <button class="semester-tab" type="button" role="tab" aria-selected="false" aria-controls="semester-2" id="tab-2" data-target="semester-2">Học kỳ II</button>
+        </div>
+
+        <div class="semester-panel active" id="semester-1" role="tabpanel" aria-labelledby="tab-1">
+          <div class="timeline">
+            <article class="timeline-item" tabindex="0" data-tooltip="Đánh giá việc hiểu và vận dụng các nguyên tắc công dân số."><span>Tuần 5</span><div><strong>Kiểm tra thường xuyên 1</strong><p>Công dân số.</p></div></article>
+            <article class="timeline-item" tabindex="0" data-tooltip="Củng cố khái niệm AI, dữ liệu, mô hình và học máy."><span>Tuần 10</span><div><strong>Giữa kỳ I</strong><p>AI và học máy cơ bản.</p></div></article>
+            <article class="timeline-item" tabindex="0" data-tooltip="Thực hành làm việc với LLM và xây dựng prompt hiệu quả."><span>Tuần 13</span><div><strong>Kiểm tra thường xuyên 2</strong><p>LLM và prompt.</p></div></article>
+            <article class="timeline-item" tabindex="0" data-tooltip="Nhận biết thiên vị và thảo luận về việc sử dụng AI có trách nhiệm."><span>Tuần 15</span><div><strong>Kiểm tra thường xuyên 3</strong><p>Dữ liệu, thiên vị và đạo đức AI.</p></div></article>
+            <article class="timeline-item highlight" tabindex="0" data-tooltip="Kết hợp sản phẩm thực hành với phần kiểm tra kiến thức."><span>Tuần 17</span><div><strong>Cuối kỳ I</strong><p>40% sản phẩm · 60% trắc nghiệm.</p></div></article>
+          </div>
+        </div>
+
+        <div class="semester-panel" id="semester-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+          <div class="timeline">
+            <article class="timeline-item" tabindex="0" data-tooltip="Thực hành xử lý dữ liệu bằng Python và Pandas."><span>Tuần 26</span><div><strong>Kiểm tra thường xuyên 1</strong><p>Python, Pandas và dữ liệu.</p></div></article>
+            <article class="timeline-item" tabindex="0" data-tooltip="Vận dụng phân loại, hồi quy hoặc cây quyết định."><span>Tuần 31</span><div><strong>Kiểm tra thường xuyên 2</strong><p>Học máy có giám sát.</p></div></article>
+            <article class="timeline-item" tabindex="0" data-tooltip="Kiểm tra kiến thức nền tảng của học kỳ II."><span>Tuần 32</span><div><strong>Giữa kỳ II</strong><p>100% trắc nghiệm.</p></div></article>
+            <article class="timeline-item" tabindex="0" data-tooltip="Đọc chỉ số đánh giá và nhận biết dấu hiệu overfitting."><span>Tuần 36</span><div><strong>Kiểm tra thường xuyên 3</strong><p>Đánh giá mô hình và overfitting.</p></div></article>
+            <article class="timeline-item highlight" tabindex="0" data-tooltip="Trình bày sản phẩm và tổng hợp kiến thức cuối khóa."><span>Tuần 38</span><div><strong>Cuối kỳ II</strong><p>40% sản phẩm · 60% trắc nghiệm.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="agreements" aria-labelledby="agreements-title">
+      <article class="info-card interactive-card reveal">
+        <div class="section-heading">
+          <span class="section-number">05</span>
+          <div>
+            <p class="kicker">Well-being &amp; giao tiếp thiện chí</p>
+            <h2 id="agreements-title">Quy ước lớp học</h2>
+          </div>
+        </div>
+
+        <p class="agreement-lead">Chúng ta cùng tạo một không gian học tập nơi mỗi người cảm thấy an toàn để đặt câu hỏi, thử nghiệm, mắc lỗi, xin hỗ trợ và tiến bộ theo nhịp phù hợp.</p>
+
+        <div class="agreement-grid">
+          <article class="agreement-item" tabindex="0" data-tooltip="Chuẩn bị giúp giờ học nhẹ nhàng hơn; khi gặp khó khăn, hãy báo sớm để được hỗ trợ.">
+            <span class="agreement-icon" aria-hidden="true">☀</span>
+            <div><strong>Sẵn sàng theo nhịp riêng</strong><p>Chuẩn bị thiết bị, tài khoản và tài liệu; chủ động chia sẻ khi cần thêm thời gian hoặc hỗ trợ.</p></div>
+          </article>
+          <article class="agreement-item" tabindex="0" data-tooltip="Dữ liệu cá nhân và thông tin nhạy cảm cần được bảo vệ trong mọi hoạt động với AI.">
+            <span class="agreement-icon" aria-hidden="true">◈</span>
+            <div><strong>Bảo vệ sự riêng tư</strong><p>Chỉ sử dụng dữ liệu phù hợp; không đưa thông tin cá nhân hoặc nhạy cảm vào công cụ AI.</p></div>
+          </article>
+          <article class="agreement-item" tabindex="0" data-tooltip="Lỗi giúp chúng ta nhận ra điều cần điều chỉnh và hiểu hệ thống sâu hơn.">
+            <span class="agreement-icon" aria-hidden="true">↻</span>
+            <div><strong>Thử nghiệm với sự tò mò</strong><p>Tự chạy mã, kiểm chứng và giải thích kết quả; xem lỗi là một phần tự nhiên của quá trình học.</p></div>
+          </article>
+          <article class="agreement-item" tabindex="0" data-tooltip="Hỏi để hiểu, lắng nghe để kết nối và góp ý vào sản phẩm thay vì phán xét con người.">
+            <span class="agreement-icon" aria-hidden="true">♡</span>
+            <div><strong>Giao tiếp thiện chí</strong><p>Lắng nghe, hỏi rõ và góp ý cụ thể vào ý tưởng hoặc sản phẩm với thái độ tôn trọng.</p></div>
+          </article>
+          <article class="agreement-item" tabindex="0" data-tooltip="Ghi nguồn là cách thể hiện sự trân trọng đối với công sức và ý tưởng của người khác.">
+            <span class="agreement-icon" aria-hidden="true">✦</span>
+            <div><strong>Tôn trọng công sức</strong><p>Ghi nguồn, tôn trọng bản quyền và trung thực khi trình bày phần việc của mình.</p></div>
+          </article>
+          <article class="agreement-item" tabindex="0" data-tooltip="Một nhóm khỏe mạnh chia sẻ trách nhiệm, trao đổi sớm và cùng tìm giải pháp.">
+            <span class="agreement-icon" aria-hidden="true">∞</span>
+            <div><strong>Cùng nhau tiến bộ</strong><p>Chia sẻ nhiệm vụ công bằng, giữ cam kết đã thống nhất và hỗ trợ nhau khi phù hợp.</p></div>
+          </article>
+        </div>
+
+        <div class="wellbeing-panel">
+          <div class="wellbeing-copy">
+            <span class="shield" aria-hidden="true">✓</span>
+            <div>
+              <strong>An toàn để hỏi · An toàn để thử · An toàn để sửa</strong>
+              <p>Mỗi thành viên đều có quyền được lắng nghe, được nghỉ một nhịp khi quá tải và được tìm kiếm sự hỗ trợ.</p>
+            </div>
+          </div>
+          <div class="checkin" aria-labelledby="checkin-title">
+            <strong id="checkin-title">Check-in đầu giờ</strong>
+            <p>Hôm nay em đang ở trạng thái nào?</p>
+            <div class="checkin-options" role="group" aria-label="Chọn trạng thái học tập">
+              <button type="button" data-checkin="Sẵn sàng khám phá! Hãy bắt đầu bằng một câu hỏi em đang tò mò.">Sẵn sàng</button>
+              <button type="button" data-checkin="Không sao khi cần thêm thời gian. Hãy chia nhiệm vụ thành một bước nhỏ trước tiên.">Cần thêm thời gian</button>
+              <button type="button" data-checkin="Cảm ơn em đã lên tiếng. Hãy trao đổi với giáo viên hoặc một bạn đồng hành để được hỗ trợ.">Cần hỗ trợ</button>
+            </div>
+            <p class="checkin-message" id="checkin-message" aria-live="polite">Chọn một trạng thái để nhận gợi ý phù hợp.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section container" id="expectations" aria-labelledby="expectations-title">
+      <div class="section-heading purple reveal">
+        <span class="section-number">06</span>
+        <div>
+          <p class="kicker">Đồng hành</p>
+          <h2 id="expectations-title">Học sinh và phụ huynh cùng tạo nên hành trình học tập tích cực</h2>
+        </div>
+      </div>
+      <div class="expectation-grid">
+        <article class="expectation-card student interactive-card reveal" tabindex="0" data-tooltip="Chủ động không có nghĩa là phải tự làm mọi thứ; biết tìm kiếm hỗ trợ cũng là một năng lực.">
+          <div class="expectation-icon" aria-hidden="true">🎓</div>
+          <h3>Đối với học sinh</h3>
+          <p>Chủ động theo dõi nhiệm vụ trên Canvas LMS, tham gia các hoạt động thực hành và tập giải thích dữ liệu, mã nguồn, mô hình cùng kết quả bằng ngôn ngữ của mình. Khi gặp khó khăn, các em được khuyến khích đặt câu hỏi, xin hỗ trợ, kiểm chứng nội dung do AI cung cấp và duy trì nhịp học cân bằng.</p>
+        </article>
+        <article class="expectation-card parent interactive-card reveal" tabindex="0" data-tooltip="Những câu hỏi mở như “Con đang khám phá điều gì?” thường tạo động lực tốt hơn việc chỉ hỏi điểm số.">
+          <div class="expectation-icon" aria-hidden="true">🤝</div>
+          <h3>Đối với phụ huynh</h3>
+          <p>Hỗ trợ môi trường và thiết bị học tập phù hợp, trò chuyện với học sinh bằng các câu hỏi cởi mở về tiến độ và trải nghiệm trên LMS. Khuyến khích các em tự thử nghiệm, bình tĩnh sửa lỗi, sử dụng Internet và AI đúng mục đích, đồng thời ghi nhận nỗ lực và sự tiến bộ.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="container cta-inner reveal">
+        <div>
+          <p class="eyebrow">Học bằng cách kiến tạo</p>
+          <h2 id="cta-title">Sẵn sàng khám phá hệ thống AI đầu tiên?</h2>
+          <p>Mỗi dự án bắt đầu từ một câu hỏi có ý nghĩa, một bộ dữ liệu phù hợp và một nhóm sẵn sàng lắng nghe nhau.</p>
+        </div>
+        <a class="button light-button" href="mailto:ict.vuongnd@lsts.edu.vn?subject=Trao%20đổi%20về%20lớp%20Thiết%20kế%20hệ%20thống%20AI%20Level%201">Trao đổi với giáo viên</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="brand-mark small">AI</span><div><strong>Thiết kế hệ thống AI Level 1</strong><span>Nhóm ICT trường THCS và THPT Đinh Thiện Lý</span></div></div>
+      <p>Giáo viên: Nguyễn Đình Vương · <a href="mailto:ict.vuongnd@lsts.edu.vn">ict.vuongnd@lsts.edu.vn</a></p>
+    </div>
+  </footer>
+
+  <div class="tooltip" id="global-tooltip" role="tooltip" aria-hidden="true"></div>
+  <button class="back-to-top" type="button" aria-label="Về đầu trang">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
